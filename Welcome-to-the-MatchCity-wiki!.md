@@ -1,4 +1,4 @@
-# Welcome to the MatchCity wiki!
+# Design
 
 This page is to help explain how this game is intended to work. When you start, you are greeted by an empty grid, and you see a random tile in the **bottom left corner**.
 
